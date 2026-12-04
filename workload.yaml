@@ -1,0 +1,11 @@
+apiVersion: openchoreo.dev/v1alpha1
+metadata:
+  name: wso2-cloud-status-page-backend
+endpoints:
+- name: default-endpoint
+  displayName: Default Endpoint
+  port: 8080
+  type: HTTP
+  basePath: /
+  visibility:
+  - external
